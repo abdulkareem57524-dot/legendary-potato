@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyApplication</string>
+    <string name="welcome_title">Hello, Android!</string>
+    <string name="welcome_subtitle">Material 3 • Kotlin • API 36</string>
+    <string name="tap_count_label">Button taps: %1$d</string>
+    <string name="increment_button">Tap Me</string>
+</resources>

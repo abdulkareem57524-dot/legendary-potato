@@ -1,0 +1,11 @@
+GITHUB UPLOAD CHECKLIST
+
+1. Create an empty GitHub repository.
+2. Open Add file > Upload files.
+3. Extract this ZIP first.
+4. Select everything INSIDE the extracted project folder, including hidden .gitignore and .github folders.
+5. Upload those contents directly to the repository root. Do not upload an extra enclosing folder.
+6. Commit changes. Open the Actions tab to watch the build.
+7. Download app-debug from the successful workflow run's Artifacts section.
+
+Do not upload passwords, API keys, or private keystore files.
